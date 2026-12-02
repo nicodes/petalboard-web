@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Follow the signal through a virtual guitar pedalboard, amp and cabinet.">
+  <meta name="theme-color" content="#101419">
+  <meta property="og:title" content="Docs · Petalboard">
+  <meta property="og:description" content="Follow the signal through a virtual guitar pedalboard, amp and cabinet.">
+
+  <title>Docs · Petalboard</title>
+  <link rel="canonical" href="https://nicodes.github.io/petalboard-web/docs/">
+  <link rel="icon" href="../assets/petalboard.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../" aria-label="Petalboard home"><img src="../assets/petalboard.svg" width="31" height="31" alt="">Petalboard</a>
+      <nav class="navigation" aria-label="Main navigation"><a href="../start/">Quickstart</a><a href="../docs/" aria-current="page">Docs</a><a href="https://github.com/nicodes/petalboard-web">GitHub</a></nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="docs-layout wrap">
+  <aside class="on-page">
+    <nav aria-label="On this page">
+      <details open><summary>Signal chain</summary><div class="on-page-subsections" role="group" aria-label="Signal chain topics"><a href="#signal">Choose the order of effects</a>
+<a href="#amplifier">Set the amp and cabinet</a></div></details>
+      <details open><summary>Custom pedals</summary><div class="on-page-subsections" role="group" aria-label="Custom pedals topics"><a href="#patches">Connect effect stages</a>
+<a href="#controls">Map controls and modulation</a></div></details>
+      <details open><summary>Presets and examples</summary><div class="on-page-subsections" role="group" aria-label="Presets and examples topics"><a href="#presets">Start with a clean practice rig</a>
+<a href="#ambient">Build a wider, longer sound</a>
+<a href="#save">Keep a board</a></div></details>
+    </nav>
+  </aside>
+  <article class="article">
+    <h1 class="visually-hidden">Docs</h1>
+<section>
+  <h2 id="signal">Signal chain</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="order">Choose the order of effects</h3>
+<p>A pedal processes the output of the pedal before it. Putting overdrive before delay gives the repeats the already driven sound. Reverse the order to feed the repeats into the drive.</p><figure class="diagram"><figcaption>Follow the signal</figcaption><ol class="flow"><li><strong>Input</strong><span>Guitar interface</span></li><li class="focus-node"><strong>Pedals</strong><span>Drive and delay</span></li><li><strong>Amp</strong><span>Model and cabinet</span></li><li><strong>Output</strong><span>Headphones</span></li></ol></figure>
+</section>
+<section>
+  <h3 id="amplifier">Set the amp and cabinet</h3>
+<p>The amp comes after the pedal chain. Use the amp model, cabinet, gain and EQ to shape the whole rig, then set the listening level at the output.</p>
+</section>
+</div>
+</section>
+<section>
+  <h2 id="patches">Custom pedals</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="stages">Connect effect stages</h3>
+<p>A serial patch passes the same signal through one effect after another. A parallel patch splits it so you can keep a cleaner path alongside a processed one, then mix them back together.</p><figure class="diagram"><figcaption>One serial patch</figcaption><ol class="flow"><li><strong>Input</strong><span>Incoming signal</span></li><li class="focus-node"><strong>Drive</strong><span>Add saturation</span></li><li><strong>Delay</strong><span>Add repeats</span></li><li><strong>Output</strong><span>Return to the board</span></li></ol></figure>
+</section>
+<section>
+  <h3 id="controls">Map controls and modulation</h3>
+<p>Expose the settings you want to adjust on the pedal enclosure. An LFO can vary a supported effect parameter over time, such as the depth or cutoff of a suitable stage. Start with a small depth so you can hear what it changes.</p>
+</section>
+</div>
+</section>
+<section>
+  <h2 id="presets">Presets and examples</h2>
+<div class="docs-sections">
+<section>
+  <h3 id="clean">Start with a clean practice rig</h3>
+<p>A clean amp, a compressor and a little reverb give you a simple practice signal: compression evens out the attack, and the reverb adds a short tail.</p>
+</section>
+<section>
+  <h3 id="ambient">Build a wider, longer sound</h3>
+<p>Place chorus ahead of delay, then feed the repeats into reverb. Change one mix setting at a time so the original notes remain audible.</p>
+</section>
+<section>
+  <h3 id="save">Keep a board</h3>
+<p>Presets capture the pedal order and settings along with the amp and cabinet. Browser presets are stored locally for that browser.</p>
+</section>
+</div>
+</section>
+
+  </article>
+</div>
+  </main>
+</body>
+</html>
