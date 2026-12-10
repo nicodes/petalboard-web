@@ -12,7 +12,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@builder.io/qwik": "^1.20.4",
+    "@builder.io/qwik": "^1.20.5",
     "@qwikdev/astro": "^0.8.3",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^5.18.1",
